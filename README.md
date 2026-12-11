@@ -23,5 +23,5 @@ Me interesa crear aplicaciones web, móviles y videojuegos, y aprender cómo int
 
 ## 📫 Contacto
 
-- LinkedIn: [Jorge Tinaut](www.linkedin.com/in/jorge-tinaut-vazquez)
+- LinkedIn: [Jorge Tinaut](https://www.linkedin.com/in/jorge-tinaut-vazquez/)
 - Correo: [jorgetinaut@gmail.com](mailto:jorgetinaut@gmail.com)
