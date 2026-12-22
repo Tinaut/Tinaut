@@ -17,9 +17,13 @@ Me interesa crear aplicaciones web, móviles y videojuegos, y aprender cómo int
 ## 🚀 Proyectos destacados
 
 - **[App de compraventa tipo Wallapop](https://github.com/Tinaut/Proyecto-Final-de-curso-Dam)**
-  Aplicación Android con registro, anuncios con fotos y ubicación, chat y notificaciones. Proyecto final de DAM.
+  Aplicación Android en Kotlin con registro, anuncios con fotos y ubicación, chat y notificaciones. Proyecto final de DAM.
 - **[Asistente de correo con IA](https://github.com/Tinaut/Proyecto-digitalizacion-IA-asistente-de-correo)**
   Programa en Python que clasifica correos de Gmail con etiquetas, mueve el spam y crea respuestas con la API de Gemini. Incluye una web de pruebas con Flask y Docker.
+- **[Batería de periféricos](https://github.com/Tinaut/Aplicacion-Bateria-Perifericos)**
+  Aplicación de escritorio para Windows en Python (PySide6) que muestra la batería de auriculares, mandos y dispositivos Bluetooth en la barra de tareas y bandeja del sistema.
+- **[Unfollowed Instagram](https://github.com/Tinaut/Unfollowed-instagram)**
+  Aplicación multiplataforma en TypeScript para comprobar qué cuentas no te siguen de vuelta a partir del archivo de exportación de Instagram.
 
 ## 📫 Contacto
 
